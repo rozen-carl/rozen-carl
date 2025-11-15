@@ -6,6 +6,6 @@ Currently, exploring new technologies to work on and apply the skills that I dev
 
 I'm growing to become a Full stack Engineer.
 
-My main tech stack is Java, SQL, JUnit, REST APIs
+My main tech stack is Java, Spring, Springboot, SQL, JUnit, REST APIs
 
 Hobbies: anime, gym, video games
